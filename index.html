@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maina Receipt Schema — schemas.mainahq.com</title>
+<meta name="description" content="Canonical JSON schema for Maina proof-of-correctness receipts.">
+<style>
+:root { color-scheme: light dark; }
+body { font: 16px/1.55 system-ui, -apple-system, sans-serif; max-width: 720px; margin: 2.5rem auto; padding: 0 1.25rem; }
+h1 { font-size: 1.6rem; margin-bottom: 0.25rem; }
+.tag { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.85rem; opacity: 0.7; }
+pre { background: rgba(127,127,127,0.1); padding: 0.75rem 1rem; border-radius: 6px; overflow-x: auto; font-size: 0.88rem; }
+code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+a { color: #0969da; }
+@media (prefers-color-scheme: dark) { a { color: #58a6ff; } }
+.versions { display: grid; grid-template-columns: auto 1fr; gap: 0.25rem 1rem; margin: 1.25rem 0; }
+.versions dt { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+</style>
+</head>
+<body>
+<h1>Maina Receipt Schema</h1>
+<p class="tag">schemas.mainahq.com</p>
+
+<p>Canonical JSON schema for <strong>Maina proof-of-correctness receipts</strong> — the integrity-checked document emitted by the <a href="https://github.com/mainahq/maina">Maina verification pipeline</a> on every PR.</p>
+
+<h2>Versions</h2>
+<dl class="versions">
+  <dt><a href="/v1.json">v1.json</a></dt>
+  <dd>Current. Immutable — pin it and it will never change.</dd>
+</dl>
+
+<h2>Pin it</h2>
+<pre><code>{
+  "$schema": "https://schemas.mainahq.com/v1.json"
+}</code></pre>
+
+<h2>Install</h2>
+<pre><code>npm install @mainahq/receipt-schema</code></pre>
+
+<h2>Verify a receipt offline</h2>
+<pre><code>npx @mainahq/cli verify-receipt path/to/receipt.json</code></pre>
+
+<h2>Links</h2>
+<ul>
+  <li><a href="https://github.com/mainahq/receipt-schema">mainahq/receipt-schema</a> — this repo</li>
+  <li><a href="https://github.com/mainahq/maina">mainahq/maina</a> — CLI + verification pipeline</li>
+  <li><a href="https://www.npmjs.com/package/@mainahq/receipt-schema">@mainahq/receipt-schema</a> on npm</li>
+  <li><a href="https://datatracker.ietf.org/doc/html/rfc8785">RFC 8785</a> — JSON Canonicalization Scheme</li>
+</ul>
+</body>
+</html>

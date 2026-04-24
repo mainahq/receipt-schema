@@ -1,0 +1,40 @@
+{
+	"name": "@mainahq/receipt-schema",
+	"version": "1.0.0",
+	"description": "Canonical JSON schema for Maina proof-of-correctness receipts.",
+	"keywords": [
+		"maina",
+		"receipt",
+		"json-schema",
+		"verification",
+		"ai",
+		"code-review"
+	],
+	"homepage": "https://schemas.mainahq.com",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/mainahq/receipt-schema.git"
+	},
+	"license": "MIT",
+	"author": "Maina HQ <hello@mainahq.com>",
+	"type": "module",
+	"main": "./types.ts",
+	"types": "./types.ts",
+	"exports": {
+		".": {
+			"types": "./types.ts",
+			"default": "./types.ts"
+		},
+		"./v1.json": "./v1.json"
+	},
+	"files": [
+		"v1.json",
+		"types.ts",
+		"LICENSE",
+		"README.md"
+	],
+	"publishConfig": {
+		"access": "public",
+		"provenance": true
+	}
+}
